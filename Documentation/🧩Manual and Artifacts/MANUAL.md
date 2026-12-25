@@ -65,6 +65,6 @@ In this version, the grid and the Discovered list do not show. A shared style ru
 
 ## Limits
 
-- Three label stocks are built in. You cannot add a stock in the page.
+- The page has three built-in label stocks. You cannot add a stock in the page.
 - The rows are three.
-- The scan code is text only. No symbol is drawn.
+- The scan code is text only. The page draws no symbol.
