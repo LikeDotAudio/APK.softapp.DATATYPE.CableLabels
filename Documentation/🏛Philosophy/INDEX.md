@@ -5,5 +5,8 @@ The principles this code keeps, each pointed at the code that keeps it.
 ← [Wiki home](../README.md)
 
 <!-- wiki:index -->
-_Nothing filed here yet._
+| Page | What |
+|---|---|
+| [CHARACTER.md](CHARACTER.md) | DATATYPE.CableLabels character |
+| [PRINCIPLES.md](PRINCIPLES.md) | DATATYPE.CableLabels principles |
 <!-- /wiki:index -->
